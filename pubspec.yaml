@@ -1,0 +1,75 @@
+name: supply_chain_app
+description: "Smart Warehouse - Supply Chain Management App for Staff & Driver"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP & Networking
+  dio: ^5.7.0
+  
+  # State Management
+  flutter_riverpod: ^2.6.1
+  
+  # Routing
+  go_router: ^14.8.1
+  
+  # Secure Storage
+  flutter_secure_storage: ^9.2.4
+  
+  # JSON Serialization
+  json_annotation: ^4.9.0
+  
+  # Google Fonts
+  google_fonts: ^6.2.1
+  
+  # GPS / Location
+  geolocator: ^13.0.2
+  
+  # Date formatting
+  intl: ^0.19.0
+  
+  # Loading shimmer effect
+  shimmer: ^3.0.0
+  
+  # Pull to refresh
+  pull_to_refresh_flutter3: ^2.0.2
+  
+  # Socket.IO client for realtime notifications
+  socket_io_client: ^3.0.2
+  
+  # Cached network images
+  cached_network_image: ^3.4.1
+  
+  # Flutter SVG
+  flutter_svg: ^2.0.17
+  
+  # Animations
+  flutter_animate: ^4.5.2
+  
+  # URL launcher (for maps navigation)
+  url_launcher: ^6.3.1
+  
+  # Barcode scanner
+  mobile_scanner: ^5.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  json_serializable: ^6.9.4
+  build_runner: ^2.4.14
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
